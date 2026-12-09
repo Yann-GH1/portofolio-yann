@@ -4,14 +4,13 @@ toggleBtn.textContent = '🌙 Dark Mode';
 nav.appendChild(toggleBtn);
 
 if (localStorage.getItem('theme') === 'dark') {
-    document.body.classList.add('dark-mode');
     toggleBtn.textContent = '☀️Light Mode';
 }
 
 toggleBtn.addEventListener('click', () => {
-    document.body.classList.toggle('dark-mode');
+    document.documentElement.classList.toggle('dark-mode');
 
-    if (document.body.classList.contains('dark-mode')) {
+    if (document.documentElement.classList.contains('dark-mode')) {
         toggleBtn.textContent = '☀️Light Mode';
         localStorage.setItem('theme', 'dark')
     } else {

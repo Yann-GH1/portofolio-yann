@@ -13,8 +13,8 @@ body {
     line-height: 1.6;
     background-color: #f4f4f4;
     color: #333;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
-
 
 
 
@@ -62,6 +62,15 @@ nav button {
     align-items: center;
     text-align: center;
     padding: 2rem;
+}
+
+.profile-pic {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #00bcd4;
+    margin-bottom: 1.5rem;
 }
 
 #hero h1 {
@@ -132,6 +141,12 @@ h2 {
     padding: 1.5rem;
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
 }
 
 .project-card h3 {
@@ -170,13 +185,16 @@ footer {
     padding: 1.5rem;
 }
 
-body.dark-mode {
+html.dark-mode body {
     background-color: #121212;
     color: #f4f4f4;
 }
 
-body.dark-mode .project-card {
+html.dark-mode .project-card {
     background-color: #1e1e1e;
     color: #f4f4f4;
 }
 
+html.dark-mode #Contact a {
+    color: #00bcd4;
+}

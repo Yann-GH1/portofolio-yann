@@ -4,8 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portofolio Yann</title>
-<link rel="stylesheet" href="css/style.css">
-
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark-mode');
+        }
+    </script>
 </head>
 
 <body>
@@ -18,6 +22,8 @@
 </nav>   
 
 <section id="hero">
+    <img src="https://github.com/Yann-GH1" alt="Yann Profile Picture"   class="profile-picture">
+
     <h1>Hello, I'm Yann</h1>
 
     <p>Welcome to my portfolio. I am a web developer passionate about creating engaging and functional digital experiences.</p>
