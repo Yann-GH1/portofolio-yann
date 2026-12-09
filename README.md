@@ -20,7 +20,7 @@ View the live website here: https://yann-gh1.github.io/portofolio-yann/
 - **JavaScript (ES6):** Interactive theme switcher and localStorage integration.
 
 ## Project Structure
-```text
+
 portofolio-yann/
 ├── css/
 │   └── style.css
@@ -28,7 +28,6 @@ portofolio-yann/
 │   └── script.js
 ├── index.html
 └── README.md
-```
 
 ## Author
 
