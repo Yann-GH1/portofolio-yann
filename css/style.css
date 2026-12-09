@@ -102,6 +102,10 @@ h2 {
     text-align: center;
 }
 
+.skills {
+    margin-top: 2rem;
+}
+
 .skills ul {
     list-style: none;
     display: flex;
