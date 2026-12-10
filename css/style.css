@@ -19,12 +19,19 @@ body {
 
 
 nav {
-    background-color: #222;
-    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(8px);
+    padding: 1rem 2rem;
     display: flex;
     justify-content: flex-end;
     gap: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
 }
+
 nav ul {
     list-style: none;
     display: flex;
@@ -57,18 +64,24 @@ nav button {
 
 
 #hero {
-    min-height: 80vh;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
     padding: 2rem;
+    background:  linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('../img/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
 }
 
 #hero h1 {
     font-size: 2.5rem;
     margin-bottom: 1rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
 }
 
 #hero p {
@@ -102,6 +115,8 @@ h2 {
     font-size: 2rem;
     margin-bottom: 1.5rem;
     text-align: center;
+    letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
 .about-countainer {
