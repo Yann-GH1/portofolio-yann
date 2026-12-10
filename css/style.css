@@ -75,6 +75,8 @@ nav button {
     background-size: cover;
     background-position: center;
     color: #fff;
+    opacity: 1;
+    transform: none;
 }
 
 #hero h1 {
@@ -106,6 +108,11 @@ nav button {
 
 
 #About, #Project, #Contact {
+    min-height: 100vh;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     padding: 4rem 2rem;
     max-width: 1000px;
     margin: 0 auto;
@@ -232,3 +239,15 @@ html.dark-mode .project-card {
 html.dark-mode #Contact a {
     color: #00bcd4;
 }
+
+section {
+    opacity: 0;
+    transform:  translatey(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+section.visible {
+    opacity: 1;
+    transform: translatey(0);
+}
+

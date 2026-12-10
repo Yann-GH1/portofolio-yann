@@ -18,3 +18,17 @@ toggleBtn.addEventListener('click', () => {
         localStorage.setItem('theme', 'light');
     }
 });
+
+const sections = document.querySelectorAll('section');
+
+const observer = new IntersectionObserver((entris) =>{
+    entris.forEach(entry => {
+       if (entry.isIntersecting) {
+           entry.target.classList.add('visible');
+       }
+    })
+}, { threshold: 0.2 });
+
+sections.forEach(sections => {
+    observer.observe(sections)
+});
